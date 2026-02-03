@@ -14,6 +14,7 @@ model HealthCheck {
 
 model User {
   id           String   @id @default(uuid())
+  externalId   String?  @unique
   email        String   @unique
   passwordHash String
   displayName  String?
@@ -22,11 +23,165 @@ model User {
   createdAt    DateTime @default(now())
   updatedAt    DateTime @updatedAt
 
+  assignedLeads Lead[]        @relation("AssignedLeads")
+ 
+  createdInteractions  Interaction[] @relation("RepInteractions")
+  assignedInteractions Interaction[] @relation("InteraActionAssignee")
+  notifications        Notification[]
+
+
+
   @@index([role])
+}
+
+model Lead {
+  id                        String        @id @default(uuid())
+  externalId                String?       @unique
+  companyName               String        @map("company_name")
+  area                      String?
+  phone                     String?
+  contactName               String?       @map("contact_name")
+  mobile                    String?
+  email                     String?
+  addressInfo               String?       @map("address_info")
+  leadSource                String?       @map("lead_source")
+  leadType                  String?       @map("lead_type")
+  interestedProduct         String?       @map("interested_product")
+  stage                     LeadStage     @default(New)
+  priority                  LeadPriority? @default(Medium)
+
+  nextFollowupAt            DateTime?     @map("next_followup_at")
+  lastInteractionAt         DateTime?     @map("last_interaction_at")
+
+  assignedToUserId          String?       @map("assigned_to_user_id")
+  assignedTo                User?         @relation("AssignedLeads", fields: [assignedToUserId], references: [id], onDelete: SetNull)
+
+  storeLat                  Float?        @map("store_lat")
+  storeLng                  Float?        @map("store_lng")
+  storeLocationAccuracyM    Int?          @map("store_location_accuracy_m")
+  storeLocationUpdatedAt    DateTime?     @map("store_location_updated_at")
+
+  metadata                  Json?
+
+  interactions              Interaction[]
+
+  createdAt                 DateTime      @default(now()) @map("created_at")
+  updatedAt                 DateTime      @updatedAt @map("updated_at")
+
+  @@map("leads")
+  @@index([assignedToUserId])
+  @@index([nextFollowupAt])
+  @@index([stage])
+}
+
+
+model Interaction {
+  id                   String          @id @default(uuid())
+  subject              String          
+  leadId               String          @map("lead_id")
+  lead                 Lead            @relation(fields: [leadId], references: [id], onDelete: Cascade)
+
+  createdByUserId      String          @map("created_by_user_id")
+  createdBy            User            @relation("RepInteractions", fields: [createdByUserId], references: [id], onDelete: Restrict)
+  
+  assignedToUserId     String?        @map("assigned_to_user_id")
+  assignedToUser       User?          @relation("InteraActionAssignee", fields: [assignedToUserId], references: [id], onDelete: SetNull)
+
+  occurredAt           DateTime        @default(now()) @map("occurred_at")
+
+  creationType         InteractionCreationType
+  mode                 InteractionMode
+  status               InteractionStatus       @default(pending)
+  outcome              String          @default("visited")
+  notes                String?
+  attempts             Int?
+
+  nextFollowupAt       DateTime?       @map("next_followup_at")
+
+  visitLat             Float?          @map("visit_lat")
+  visitLng             Float?          @map("visit_lng")
+  visitAccuracyM       Int?            @map("visit_accuracy_m")
+  distanceM            Int?            @map("distance_m")
+  locationStatus       String?         @map("location_status")
+
+  createdAt            DateTime        @default(now()) @map("created_at")
+  updatedAt            DateTime        @updatedAt @map("updated_at")
+
+  @@map("interactions")
+  @@index([leadId, occurredAt(sort: Desc)])
+  @@index([createdByUserId, occurredAt(sort: Desc)])
 }
 
 enum Role {
   ADMIN
   REP
   MANAGER
+}
+
+enum LeadStage {
+  New
+  Contacted
+  Interested
+  Negotiation
+  Converted
+  Lost
+}
+
+enum LeadPriority {
+  Low
+  Medium
+  High
+}
+
+enum InteractionMode {
+  visit
+  call
+  message
+  whatsapp
+}
+
+enum InteractionOutcome {
+  visited
+  contacted
+  interested
+  negotiated
+  converted
+  lost
+}
+
+enum InteractionCreationType {
+  assignedByOther
+  selfCreated
+
+  systemCreated
+}
+
+enum InteractionStatus {
+  pending
+  in_progress
+  completed
+}
+
+model Notification {
+  id          String           @id @default(uuid())
+  userId      String           @map("user_id")
+  user        User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  link        String?
+  title       String
+  description String
+  type        NotificationType
+  readStatus  Boolean          @default(false) @map("read_status")
+  readAt      DateTime?        @map("read_at")
+  isDeleted   Boolean          @default(false) @map("is_deleted")
+  createdAt   DateTime         @default(now()) @map("created_at")
+
+  @@map("notifications")
+  @@index([userId])
+  @@index([readStatus])
+}
+
+enum NotificationType {
+  LeadAssigned
+  InteractionScheduled
+  System
 }

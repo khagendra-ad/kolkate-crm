@@ -8,11 +8,19 @@ import { typeDefs as baseTypeDefs } from './graphql/schema';
 import { resolvers as baseResolvers } from './graphql/resolvers';
 import { authTypeDefs } from './modules/auth/auth.schema';
 import { authResolvers } from './modules/auth/auth.resolvers';
+import { leadTypeDefs } from './modules/leads/leads.schema';
+import { leadResolvers } from './modules/leads/leads.resolvers';
+import { interactionTypeDefs } from './modules/interactions/interactions.schema';
+import { interactionResolvers } from './modules/interactions/interactions.resolvers';
+import { notificationTypeDefs } from './modules/notifications/notifications.schema';
+import { notificationResolvers } from './modules/notifications/notifications.resolvers';
 import { buildContext } from './context/buildContext';
 import { ENV } from './config/env';
 import { prisma } from './prisma/client';
 import { authRoutes } from './modules/auth/auth.routes';
+import { zohoRoutes } from './modules/zoho/zoho.routes';
 import { requireAuth } from './middleware/auth';
+import { logger } from './lib/logger';
 
 async function startServer() {
     const app = express();
@@ -21,14 +29,14 @@ async function startServer() {
     // DB Connection Test
     try {
         await prisma.$queryRaw`SELECT 1`;
-        console.log('✅ DB connection successful');
+        logger.info('✅ DB connection successful');
     } catch (error) {
-        console.warn('⚠️ DB connection failed:', error);
+        logger.error('⚠️ DB connection failed', { error });
     }
 
     const server = new ApolloServer({
-        typeDefs: [baseTypeDefs, authTypeDefs],
-        resolvers: [baseResolvers, authResolvers],
+        typeDefs: [baseTypeDefs, authTypeDefs, leadTypeDefs, interactionTypeDefs, notificationTypeDefs],
+        resolvers: [baseResolvers, authResolvers, leadResolvers, interactionResolvers, notificationResolvers],
     });
 
     await server.start();
@@ -44,6 +52,8 @@ async function startServer() {
 
     // REST routes
     app.use('/auth', authRoutes);
+    app.use('/zoho', zohoRoutes);
+
 
     app.get('/protected', requireAuth, (req: any, res) => {
         res.json({ message: 'Access granted', user: req.user });
@@ -61,8 +71,8 @@ async function startServer() {
         httpServer.listen({ port: Number(ENV.PORT) }, resolve)
     );
 
-    console.log(`🚀 REST ready at http://localhost:${ENV.PORT}/auth`);
-    console.log(`🚀 GraphQL ready at http://localhost:${ENV.PORT}/graphql`);
+    logger.info(`🚀 REST ready at http://localhost:${ENV.PORT}/auth`);
+    logger.info(`🚀 GraphQL ready at http://localhost:${ENV.PORT}/graphql`);
 }
 
 startServer();

@@ -1,6 +1,6 @@
 export const authTypeDefs = `#graphql
   type User {
-    id: String!
+    id: ID!
     email: String!
     displayName: String
     role: String!

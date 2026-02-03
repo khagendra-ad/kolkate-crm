@@ -1,0 +1,179 @@
+2026-01-26 23:07:13 [error]: API Error: register {"operation":"register","error":"Cannot read properties of undefined (reading 'id')","params":"{\"email\":\"khagendra@test.com\"}"}
+TypeError: Cannot read properties of undefined (reading 'id')
+    at Object.register (D:\Projects\Professional\Unijoy\FieldSalesApi\src\modules\auth\auth.resolvers.ts:10:61)
+    at field.resolve (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\utils\schemaInstrumentation.ts:82:22)
+    at executeField (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:500:20)
+    at D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:385:22
+    at promiseReduce (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\jsutils\promiseReduce.js:23:9)
+    at executeFieldsSerially (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:381:43)
+    at executeOperation (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:355:14)
+    at execute (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:136:20)
+    at executeIncrementally (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\incrementalDeliveryPolyfill.ts:114:17)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-01-30 15:54:55 [error]: API Error: register {"operation":"register","error":"Cannot read properties of undefined (reading 'id')","params":"{\"email\":\"khagendra@test.com\"}"}
+TypeError: Cannot read properties of undefined (reading 'id')
+    at Object.register (D:\Projects\Professional\Unijoy\FieldSalesApi\src\modules\auth\auth.resolvers.ts:10:61)
+    at field.resolve (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\utils\schemaInstrumentation.ts:82:22)
+    at executeField (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:500:20)
+    at D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:385:22
+    at promiseReduce (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\jsutils\promiseReduce.js:23:9)
+    at executeFieldsSerially (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:381:43)
+    at executeOperation (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:355:14)
+    at execute (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:136:20)
+    at executeIncrementally (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\incrementalDeliveryPolyfill.ts:114:17)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-01-30 16:32:24 [error]: API Error: createLead {"operation":"createLead","error":"Authentication required"}
+Error: Authentication required
+    at Object.createLead (D:\Projects\Professional\Unijoy\FieldSalesApi\src\modules\leads\leads.resolvers.ts:63:44)
+    at field.resolve (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\utils\schemaInstrumentation.ts:82:22)
+    at executeField (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:500:20)
+    at D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:385:22
+    at promiseReduce (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\jsutils\promiseReduce.js:23:9)
+    at executeFieldsSerially (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:381:43)
+    at executeOperation (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:355:14)
+    at execute (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:136:20)
+    at executeIncrementally (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\incrementalDeliveryPolyfill.ts:114:17)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-01-30 23:04:01 [error]: Error creating user {"error":{"name":"PrismaClientValidationError","clientVersion":"6.19.2"}}
+2026-01-30 23:06:19 [error]: Error creating user {"error":{"name":"PrismaClientValidationError","clientVersion":"6.19.2"}}
+2026-01-30 23:08:55 [error]: Error creating user {"error":{"name":"PrismaClientValidationError","clientVersion":"6.19.2"}}
+2026-01-30 23:09:11 [error]: Error creating user {"error":{"name":"PrismaClientValidationError","clientVersion":"6.19.2"}}
+2026-01-31 18:34:07 [error]: API Error: login {"operation":"login","error":"Cannot read properties of undefined (reading 'id')","params":"{\"email\":\"aadhikarikhagen50@gmail.com\"}"}
+TypeError: Cannot read properties of undefined (reading 'id')
+    at Object.login (D:\Projects\Professional\Unijoy\FieldSalesApi\src\modules\auth\auth.resolvers.ts:21:58)
+    at field.resolve (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\utils\schemaInstrumentation.ts:82:22)
+    at executeField (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:500:20)
+    at D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:385:22
+    at promiseReduce (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\jsutils\promiseReduce.js:23:9)
+    at executeFieldsSerially (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:381:43)
+    at executeOperation (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:355:14)
+    at execute (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:136:20)
+    at executeIncrementally (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\incrementalDeliveryPolyfill.ts:114:17)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-01-31 18:34:24 [error]: API Error: login {"operation":"login","error":"Cannot read properties of undefined (reading 'id')","params":"{\"email\":\"aadhikarikhagen50@gmail.com\"}"}
+TypeError: Cannot read properties of undefined (reading 'id')
+    at Object.login (D:\Projects\Professional\Unijoy\FieldSalesApi\src\modules\auth\auth.resolvers.ts:21:58)
+    at field.resolve (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\utils\schemaInstrumentation.ts:82:22)
+    at executeField (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:500:20)
+    at D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:385:22
+    at promiseReduce (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\jsutils\promiseReduce.js:23:9)
+    at executeFieldsSerially (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:381:43)
+    at executeOperation (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:355:14)
+    at execute (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:136:20)
+    at executeIncrementally (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\incrementalDeliveryPolyfill.ts:114:17)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-01-31 18:39:24 [error]: API Error: login {"operation":"login","error":"Cannot read properties of undefined (reading 'id')","params":"{\"email\":\"aadhikarikhagen50@gmail.com\"}"}
+TypeError: Cannot read properties of undefined (reading 'id')
+    at Object.login (D:\Projects\Professional\Unijoy\FieldSalesApi\src\modules\auth\auth.resolvers.ts:21:58)
+    at field.resolve (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\utils\schemaInstrumentation.ts:82:22)
+    at executeField (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:500:20)
+    at D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:385:22
+    at promiseReduce (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\jsutils\promiseReduce.js:23:9)
+    at executeFieldsSerially (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:381:43)
+    at executeOperation (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:355:14)
+    at execute (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:136:20)
+    at executeIncrementally (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\incrementalDeliveryPolyfill.ts:114:17)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-01-31 19:11:12 [error]: API Error: myLeads {"operation":"myLeads","error":"Authentication required"}
+Error: Authentication required
+    at Object.myLeads (D:\Projects\Professional\Unijoy\FieldSalesApi\src\modules\leads\leads.resolvers.ts:46:41)
+    at field.resolve (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\utils\schemaInstrumentation.ts:82:22)
+    at executeField (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:500:20)
+    at executeFields (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:422:22)
+    at executeOperation (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:352:14)
+    at execute (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:136:20)
+    at executeIncrementally (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\incrementalDeliveryPolyfill.ts:114:17)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at execute (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\requestPipeline.ts:550:31)
+    at processGraphQLRequest (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\requestPipeline.ts:436:26)
+2026-01-31 19:12:29 [error]: API Error: myLeads {"operation":"myLeads","error":"Authentication required"}
+Error: Authentication required
+    at Object.myLeads (D:\Projects\Professional\Unijoy\FieldSalesApi\src\modules\leads\leads.resolvers.ts:46:41)
+    at field.resolve (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\utils\schemaInstrumentation.ts:82:22)
+    at executeField (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:500:20)
+    at executeFields (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:422:22)
+    at executeOperation (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:352:14)
+    at execute (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:136:20)
+    at executeIncrementally (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\incrementalDeliveryPolyfill.ts:114:17)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at execute (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\requestPipeline.ts:550:31)
+    at processGraphQLRequest (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\requestPipeline.ts:436:26)
+2026-01-31 19:13:52 [error]: API Error: myLeads {"operation":"myLeads","error":"Authentication required"}
+Error: Authentication required
+    at Object.myLeads (D:\Projects\Professional\Unijoy\FieldSalesApi\src\modules\leads\leads.resolvers.ts:48:41)
+    at field.resolve (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\utils\schemaInstrumentation.ts:82:22)
+    at executeField (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:500:20)
+    at executeFields (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:422:22)
+    at executeOperation (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:352:14)
+    at execute (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:136:20)
+    at executeIncrementally (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\incrementalDeliveryPolyfill.ts:114:17)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at execute (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\requestPipeline.ts:550:31)
+    at processGraphQLRequest (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\requestPipeline.ts:436:26)
+2026-01-31 19:14:21 [error]: API Error: myLeads {"operation":"myLeads","error":"Authentication required"}
+Error: Authentication required
+    at Object.myLeads (D:\Projects\Professional\Unijoy\FieldSalesApi\src\modules\leads\leads.resolvers.ts:48:41)
+    at field.resolve (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\utils\schemaInstrumentation.ts:82:22)
+    at executeField (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:500:20)
+    at executeFields (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:422:22)
+    at executeOperation (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:352:14)
+    at execute (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:136:20)
+    at executeIncrementally (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\incrementalDeliveryPolyfill.ts:114:17)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at execute (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\requestPipeline.ts:550:31)
+    at processGraphQLRequest (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\requestPipeline.ts:436:26)
+2026-01-31 19:42:48 [error]: API Error: createLead {"operation":"createLead","userId":"d5e6f55a-fd4e-4ff6-9509-5505c76171d2","error":"Maximum call stack size exceeded","params":"{\"companyName\":\"Bhaktapur Dairy\",\"area\":\"\",\"phone\":\"\",\"contactName\":\"\",\"mobile\":\"\",\"email\":\"\",\"addressInfo\":\"\",\"leadSource\":null,\"leadType\":null,\"interestedProduct\":\"\",\"storeLat\":null,\"storeLng\":null,\"storeLocationAccuracyM\":null,\"storeLocationUpdatedAt\":null}"}
+RangeError: Maximum call stack size exceeded
+    at r.get [Symbol.toStringTag] (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@prisma\client\src\runtime\getPrismaClient.ts:446:28)
+    at r.toString (<anonymous>)
+    at isDate (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@prisma\client\src\runtime\utils\date.ts:5:31)
+    at serializeArgumentsValue (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@prisma\client\src\runtime\core\jsonProtocol\serializeJsonQuery.ts:281:7)
+    at serializeArgumentsObject (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@prisma\client\src\runtime\core\jsonProtocol\serializeJsonQuery.ts:367:21)
+    at serializeArgumentsValue (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@prisma\client\src\runtime\core\jsonProtocol\serializeJsonQuery.ts:335:12)
+    at serializeArgumentsObject (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@prisma\client\src\runtime\core\jsonProtocol\serializeJsonQuery.ts:367:21)
+    at serializeArgumentsValue (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@prisma\client\src\runtime\core\jsonProtocol\serializeJsonQuery.ts:335:12)
+    at serializeArgumentsObject (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@prisma\client\src\runtime\core\jsonProtocol\serializeJsonQuery.ts:367:21)
+    at Sa (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@prisma\client\src\runtime\core\jsonProtocol\serializeJsonQuery.ts:335:12)
+2026-01-31 19:43:16 [error]: API Error: createLead {"operation":"createLead","userId":"d5e6f55a-fd4e-4ff6-9509-5505c76171d2","error":"Maximum call stack size exceeded","params":"{\"companyName\":\"Bhaktapur\",\"area\":\"\",\"phone\":\"\",\"contactName\":\"\",\"mobile\":\"\",\"email\":\"\",\"addressInfo\":\"\",\"leadSource\":null,\"leadType\":null,\"interestedProduct\":\"\",\"storeLat\":null,\"storeLng\":null,\"storeLocationAccuracyM\":null,\"storeLocationUpdatedAt\":null}"}
+RangeError: Maximum call stack size exceeded
+    at e.<instance_members_initializer> (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@prisma\client\src\runtime\core\jsonProtocol\serializeJsonQuery.ts:439:19)
+    at new e (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@prisma\client\src\runtime\core\jsonProtocol\serializeJsonQuery.ts:440:3)
+    at e.nestArgument (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@prisma\client\src\runtime\core\jsonProtocol\serializeJsonQuery.ts:557:12)
+    at serializeArgumentsObject (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@prisma\client\src\runtime\core\jsonProtocol\serializeJsonQuery.ts:362:35)
+    at serializeArgumentsValue (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@prisma\client\src\runtime\core\jsonProtocol\serializeJsonQuery.ts:335:12)
+    at serializeArgumentsObject (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@prisma\client\src\runtime\core\jsonProtocol\serializeJsonQuery.ts:367:21)
+    at serializeArgumentsValue (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@prisma\client\src\runtime\core\jsonProtocol\serializeJsonQuery.ts:335:12)
+    at serializeArgumentsObject (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@prisma\client\src\runtime\core\jsonProtocol\serializeJsonQuery.ts:367:21)
+    at serializeArgumentsValue (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@prisma\client\src\runtime\core\jsonProtocol\serializeJsonQuery.ts:335:12)
+    at Ra (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@prisma\client\src\runtime\core\jsonProtocol\serializeJsonQuery.ts:367:21)
+2026-02-01 12:27:29 [error]: API Error: getInteractions {"operation":"getInteractions","error":"Authentication required"}
+Error: Authentication required
+    at Object.getInteractions (D:\Projects\Professional\Unijoy\FieldSalesApi\src\modules\interactions\interactions.resolvers.ts:49:49)
+    at field.resolve (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\utils\schemaInstrumentation.ts:82:22)
+    at executeField (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:500:20)
+    at executeFields (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:422:22)
+    at executeOperation (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:352:14)
+    at execute (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\graphql\execution\execute.js:136:20)
+    at executeIncrementally (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\incrementalDeliveryPolyfill.ts:114:17)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at execute (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\requestPipeline.ts:550:31)
+    at processGraphQLRequest (D:\Projects\Professional\Unijoy\FieldSalesApi\node_modules\@apollo\server\src\requestPipeline.ts:436:26)
+2026-02-01 14:05:28 [error]: API Error: getInteractions {"operation":"getInteractions","userId":"d5e6f55a-fd4e-4ff6-9509-5505c76171d2","error":"raesult is not defined","params":"{\"filter\":{\"leadId\":\"d5e6f55a-fd4e-4ff6-9509-5505c76171d2\"}}"}
+ReferenceError: raesult is not defined
+    at Object.getInteractions (D:\Projects\Professional\Unijoy\FieldSalesApi\src\modules\interactions\interactions.resolvers.ts:56:68)
+2026-02-01 14:05:32 [error]: API Error: getInteractions {"operation":"getInteractions","userId":"d5e6f55a-fd4e-4ff6-9509-5505c76171d2","error":"raesult is not defined","params":"{}"}
+ReferenceError: raesult is not defined
+    at Object.getInteractions (D:\Projects\Professional\Unijoy\FieldSalesApi\src\modules\interactions\interactions.resolvers.ts:56:68)
+2026-02-01 15:12:43 [error]: API Error: login {"operation":"login","error":"Invalid credentials","params":"{\"email\":\"rajesh@gmail.com\"}"}
+Error: Invalid credentials
+    at AuthService.login (D:\Projects\Professional\Unijoy\FieldSalesApi\src\modules\auth\auth.service.ts:48:19)
+    at Object.login (D:\Projects\Professional\Unijoy\FieldSalesApi\src\modules\auth\auth.resolvers.ts:20:32)
+2026-02-01 15:28:02 [error]: Error creating interaction {"error":{}}
+2026-02-01 15:31:46 [error]: Error creating interaction {"error":{}}
+2026-02-01 15:32:43 [error]: Error creating interaction {"error":{}}
+2026-02-01 15:33:22 [error]: Error creating interaction {"error":{}}
+2026-02-01 15:34:23 [error]: Error creating interaction {"error":{}}
+2026-02-01 15:34:58 [error]: Error creating interaction {"error":{}}
+2026-02-01 15:39:05 [error]: Error creating interaction {"error":{}}
+2026-02-01 15:39:43 [error]: Error creating interaction {"error":{}}
+2026-02-01 15:43:30 [error]: Error creating interaction {"error":{}}
